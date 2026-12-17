@@ -15,17 +15,17 @@
     "pkg": "pnpm run lmnt-pkg && eleventy"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.6",
-    "@11ty/eleventy-img": "^6.0.4",
+    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy-img": "^7.1.1",
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
-    "@11ty/font-awesome": "^1.0.1",
+    "@11ty/font-awesome": "^2.2.0",
     "clean-css": "^5.3.3",
     "html-minifier-terser": "^7.2.0",
     "lit": "^3.3.3",
     "lit-html": "^3.3.3",
-    "markdown-it": "^14.3.0",
+    "markdown-it": "^15.0.3",
     "markdown-it-attrs": "^5.0.1",
-    "terser": "^5.49.0"
+    "terser": "^5.51.4"
   },
   "license": "MIT",
   "repository": "https://github.com/codyconfer/src.codyconfer.me.git",
