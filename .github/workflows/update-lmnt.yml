@@ -1,0 +1,31 @@
+name: Update lmnt submodule
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update-lmnt:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main with submodules
+        uses: actions/checkout@v5
+        with:
+          ref: main
+          submodules: recursive
+
+      - name: Update lmnt to the latest commit
+        run: git submodule update --remote lmnt
+
+      - name: Open or update pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: chore/update-lmnt-submodule
+          commit-message: "chore: update lmnt submodule"
+          title: "chore: update lmnt submodule"
+          body: "Updates the lmnt submodule to its latest upstream commit."
+          add-paths: lmnt
